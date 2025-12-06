@@ -1,0 +1,48 @@
+{
+  "users": [
+    {
+      "name": "farman",
+      "password": "login",
+      "email": "farmanali@gmail.com",
+      "id": 1
+    },
+    {
+      "name": "farman",
+      "password": "farman",
+      "email": "farman@gmail.com",
+      "id": 2
+    },
+    {
+      "name": "farman",
+      "password": "12345",
+      "email": "ali@gmail.com",
+      "id": 3
+    }
+  ],
+  "resturant": [
+    {
+      "name": "Engathi",
+      "contact": 341413423423,
+      "address": "karachi defence",
+      "id": 4
+    },
+    {
+      "name": "faree",
+      "contact": 3333,
+      "address": "ferer",
+      "id": 6
+    },
+    {
+      "name": "farha",
+      "contact": 2222,
+      "address": "343434",
+      "id": 7
+    },
+    {
+      "name": "karachi2",
+      "contact": 2342424,
+      "address": "karachi2",
+      "id": 8
+    }
+  ]
+}
